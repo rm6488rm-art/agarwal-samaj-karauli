@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>श्री अग्रवाल समाज — सेवा, संगठन एवं संस्कार</title>
+  <meta name="description"
+    content="श्री अग्रवाल समाज का आधुनिक एवं पारंपरिक डिजिटल पोर्टल — महाराजा अग्रसेन परिचय, 18 गोत्र, कार्यकारिणी, कार्यक्रम, समाज जनगणना एवं विवाह परिचय।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Top Announcement Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon-inner">
+      <div class="ribbon-invocation">
+        <span>🪔</span>
+        <span data-i18n="invocation">॥ श्री महालक्ष्म्यै नमः ॥ प्रातः स्मरणीय महाराजा अग्रसेन जी की जय</span>
+        <span class="ribbon-dot">◆</span>
+        <span data-i18n="ribbonQuote">एक ईंट • एक रुपया — समानता और सहयोग की अमर परंपरा</span>
+      </div>
+      <div class="ribbon-actions">
+        <a class="ribbon-link" href="tel:+919800000000">📞 <span data-i18n="officePhoneShort">+91 98XXX XX000</span></a>
+        <a class="ribbon-link" href="#contact" data-i18n="ribbonContact">संपर्क करें</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+        <div class="brand-crest" id="brand-crest" aria-hidden="true">
+          <!-- Custom Royal Kalash / Lotus Emblem SVG -->
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="21" stroke="#F0D27A" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.7" />
+            <path d="M24 9C26.5 14 29 17.5 29 21C29 23.8 26.8 26 24 26C21.2 26 19 23.8 19 21C19 17.5 21.5 14 24 9Z"
+              fill="#F59B38" />
+            <path d="M13 24C16.5 24 19.5 26 21 29.5C17.2 29.8 14 28.2 13 24Z" fill="#E2B84A" />
+            <path d="M35 24C31.5 24 28.5 26 27 29.5C30.8 29.8 34 28.2 35 24Z" fill="#E2B84A" />
+            <path
+              d="M14 31C17.5 32.5 20.8 33 24 33C27.2 33 30.5 32.5 34 31C32.5 36.2 28.7 39 24 39C19.3 39 15.5 36.2 14 31Z"
+              fill="#F0D27A" />
+            <circle cx="24" cy="19.5" r="2" fill="#FFF8DC" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title font-royal" data-i18n="brandName">श्री अग्रवाल समाज</span>
+          <span class="brand-subtitle" data-i18n="brandSub">अग्रोहा धरोहर • सेवा एवं संगठन</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" data-i18n="navHome">मुख्य पृष्ठ</a></li>
+        <li><a href="#heritage" data-i18n="navHeritage">परिचय व गोत्र</a></li>
+        <li><a href="#committee" data-i18n="navCommittee">कार्यकारिणी</a></li>
+        <li><a href="#events" data-i18n="navEvents">कार्यक्रम व गैलरी</a></li>
+        <li><a href="#census" data-i18n="navCensus">जनगणना</a></li>
+        <li><a href="#matrimonial" data-i18n="navMatri">विवाह परिचय</a></li>
+        <li><a href="#contact" data-i18n="navContact">संपर्क</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="hi">हिंदी</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="studio-btn" id="nav-studio-btn" style="display:none;">
+          <span>🎨</span>
+          <span data-i18n="btnStudio">थीम व फोटो</span>
+        </button>
+        <button type="button" class="auth-btn" id="nav-auth-btn" data-auth-trigger>
+          <span id="nav-auth-icon">🔒</span>
+          <span id="nav-auth-label" data-i18n="btnLogin">लॉगिन</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="drawer-header">
+        <span class="brand-title font-royal" data-i18n="brandName">श्री अग्रवाल समाज</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">×</button>
+      </div>
+      <a class="drawer-link" href="#home" data-i18n="navHome">मुख्य पृष्ठ</a>
+      <a class="drawer-link" href="#heritage" data-i18n="navHeritage">परिचय व गोत्र</a>
+      <a class="drawer-link" href="#committee" data-i18n="navCommittee">कार्यकारिणी</a>
+      <a class="drawer-link" href="#events" data-i18n="navEvents">कार्यक्रम व गैलरी</a>
+      <a class="drawer-link" href="#census" data-i18n="navCensus">जनगणना</a>
+      <a class="drawer-link" href="#matrimonial" data-i18n="navMatri">विवाह परिचय</a>
+      <a class="drawer-link" href="#contact" data-i18n="navContact">संपर्क</a>
+      <button type="button" class="btn btn-gold" style="margin-top:14px; display:none;" id="drawer-studio-btn"
+        data-i18n="btnStudio">थीम व फोटो</button>
+      <button type="button" class="btn btn-maroon" style="margin-top:10px;" id="drawer-auth-btn" data-auth-trigger>
+        <span id="drawer-auth-label" data-i18n="btnLogin">लॉगिन</span>
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <img class="hero-bg" id="hero-bg-img" src="assets/hero-banner.jpg"
+        alt="Royal Indian heritage courtyard adorned with marigolds and brass diyas" />
+      <div class="hero-overlay"></div>
+
+      <!-- Rotating subtle ornamental mandala SVG -->
+      <svg class="hero-mandala-accent" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true">
+        <circle cx="100" cy="100" r="90" stroke="#F0D27A" stroke-width="1" />
+        <circle cx="100" cy="100" r="72" stroke="#F0D27A" stroke-width="0.8" stroke-dasharray="4 4" />
+        <circle cx="100" cy="100" r="46" stroke="#F0D27A" stroke-width="1" />
+        <g stroke="#F0D27A" stroke-width="0.9">
+          <path d="M100 10 L114 48 L100 62 L86 48 Z" />
+          <path d="M100 190 L114 152 L100 138 L86 152 Z" />
+          <path d="M10 100 L48 86 L62 100 L48 114 Z" />
+          <path d="M190 100 L152 86 L138 100 L152 114 Z" />
+          <path d="M36 36 L68 56 L72 72 L56 68 Z" />
+          <path d="M164 36 L144 68 L128 72 L132 56 Z" />
+          <path d="M36 164 L56 132 L72 128 L68 144 Z" />
+          <path d="M164 164 L132 144 L128 128 L144 132 Z" />
+        </g>
+      </svg>
+
+      <div class="container hero-inner">
+        <div>
+          <div class="hero-badge" data-i18n="heroBadge">✦ श्री अग्रोहा धाम परंपरा • कुलदेवी माँ महालक्ष्मी ✦</div>
+          <h1 class="hero-title">
+            <span class="gold-text" data-i18n="heroTitle1">श्री अग्रवाल समाज</span><br />
+            <span data-i18n="heroTitle2">संस्कार, एकता व सेवा का पावन मंच</span>
+          </h1>
+          <p class="hero-mantra" data-i18n="heroMantra">॥ एक ईंट, एक रुपया — सबका साथ, सबका विकास ॥</p>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            महाराजा अग्रसेन जी के आदर्शों पर आधारित हमारा परिवार — जहाँ 18 गोत्रों की गौरवशाली परंपरा, सामाजिक सौहार्द,
+            शिक्षा, चिकित्सा और विवाह परिचय एक साथ जुड़ते हैं।
+          </p>
+          <div class="hero-ctas">
+            <a href="#census" class="btn btn-primary" data-i18n="heroCtaPrimary">जनगणना में नाम जोड़ें</a>
+            <a href="#events" class="btn btn-outline-light" data-i18n="heroCtaSecondary">आगामी कार्यक्रम देखें</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-icon">🪷</span>
+              <span data-i18n="heroH1">18 पावन गोत्र</span>
+            </div>
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-icon">🏥</span>
+              <span data-i18n="heroH2">शिक्षा व चिकित्सा सेवा</span>
+            </div>
+            <div class="hero-highlight-item">
+              <span class="hero-highlight-icon">💍</span>
+              <span data-i18n="heroH3">पारिवारिक विवाह मंच</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" id="hero-featured-card">
+          <div class="hero-card-eyebrow" data-i18n="heroCardEyebrow">आगामी प्रमुख उत्सव</div>
+          <h3 id="hero-ev-title" data-i18n="heroCardTitle">महाराजा अग्रसेन जयंती महोत्सव 2026</h3>
+          <p id="hero-ev-desc" data-i18n="heroCardDesc">सपरिवार सादर आमंत्रित — भव्य शोभायात्रा, मेधावी छात्र सम्मान एवं
+            महाप्रसाद।</p>
+          <div class="hero-event-meta">
+            <div><span>📅</span><span id="hero-ev-date" data-i18n="heroCardDate">12 अक्टूबर 2026 • प्रातः 9:00
+                बजे</span></div>
+            <div><span>📍</span><span id="hero-ev-venue" data-i18n="heroCardVenue">श्री अग्रसेन भवन, मुख्य सभागार</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-gold" style="width:100%;" id="hero-ev-rsvp-btn" data-open-rsvp="ev1"
+            data-i18n="heroCardBtn">अभी RSVP / सीट सुरक्षित करें</button>
+          <div class="quick-actions-grid">
+            <a href="#gotra-explorer" class="quick-chip" data-i18n="quickGotra">18 गोत्र सूची</a>
+            <a href="#matrimonial" class="quick-chip" data-i18n="quickMatri">विवाह परिचय</a>
+            <a href="#committee" class="quick-chip" data-i18n="navCommittee">कार्यकारिणी</a>
+            <a href="#census" class="quick-chip" data-i18n="quickCensus">समाज जनगणना</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Floating Impact Stats Strip -->
+    <div class="container stats-strip">
+      <div class="stats-card reveal">
+        <div class="stat-item">
+          <div class="stat-value" data-target="1250" data-suffix="+">1250+</div>
+          <div class="stat-label" data-i18n="stat1Label">पंजीकृत परिवार</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-target="18" data-suffix="">18</div>
+          <div class="stat-label" data-i18n="stat2Label">पावन गोत्र परंपरा</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-target="32" data-suffix="+">32+</div>
+          <div class="stat-label" data-i18n="stat3Label">वार्षिक सेवा प्रकल्प</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-target="480" data-suffix="+">480+</div>
+          <div class="stat-label" data-i18n="stat4Label">मेधावी छात्र छात्रवृत्ति</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Heritage & 18 Gotras -->
+    <section class="section" id="heritage">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="heritageEyebrow">हमारी गौरवशाली विरासत</div>
+          <h2 class="section-title" data-i18n="heritageTitle">महाराजा अग्रसेन जी एवं 18 गोत्र</h2>
+          <div class="lotus-divider"><span>🪷</span></div>
+          <p class="section-desc" data-i18n="heritageDesc">
+            अग्रोहा नगरी के संस्थापक, अहिंसा, समानता और लोककल्याण के अमर प्रणेता प्रातः स्मरणीय महाराजा अग्रसेन जी।
+          </p>
+        </div>
+
+        <div class="heritage-grid reveal">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <img id="heritage-portrait-img" src="assets/maharaja-agrasen.jpg"
+                alt="Traditional royal portrait of Maharaja Agrasen Ji" />
+            </div>
+            <div class="portrait-caption" data-i18n="portraitCaption">महाराजा अग्रसेन जी</div>
+          </div>
+
+          <div class="heritage-content">
+            <h3 data-i18n="heritageHeading">एक ईंट • एक रुपया का अमर सिद्धांत</h3>
+            <p data-i18n="heritageP1">
+              भगवान सूर्यवंश परंपरा में अवतरित महाराजा अग्रसेन जी ने प्राचीन अग्रोहा गणराज्य की स्थापना कर विश्व को
+              समाजवाद, व्यापारिक नैतिकता और पारस्परिक सहयोग का अनुपम आदर्श दिया।
+            </p>
+            <p data-i18n="heritageP2">
+              उनके शासन में कोई भी नया परिवार जब अग्रोहा में बसने आता था, तो नगर का प्रत्येक परिवार उसे एक ईंट और एक
+              रुपया भेंट करता था — जिससे वह समान सम्मान के साथ अपना घर और व्यवसाय प्रारंभ कर सके।
+            </p>
+
+            <div class="philosophy-box">
+              <p class="philosophy-quote" data-i18n="philosophyQuote">
+                “जहाँ समाज का प्रत्येक सदस्य एक-दूसरे का हाथ थामे, वहाँ अभाव कभी नहीं ठहरता।”
+              </p>
+              <p data-i18n="philosophySub">कुलदेवी: माँ आद्य महालक्ष्मी • मूल स्थान: श्री अग्रोहा धाम (हिसार, हरियाणा)
+              </p>
+            </div>
+
+            <div class="pillars-grid">
+              <div class="pillar-card">
+                <div class="pillar-icon">🕉️</div>
+                <h4 data-i18n="pillar1Title">अहिंसा व धर्म</h4>
+                <p data-i18n="pillar1Desc">करुणा, सत्यनिष्ठा और सनातन संस्कारों का संरक्षण।</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">🧱</div>
+                <h4 data-i18n="pillar2Title">समानता व एकता</h4>
+                <p data-i18n="pillar2Desc">एक ईंट-एक रुपया की भावना से समाज का सशक्तिकरण।</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">🤝</div>
+                <h4 data-i18n="pillar3Title">निःस्वार्थ सेवा</h4>
+                <p data-i18n="pillar3Desc">शिक्षा, चिकित्सा, धर्मशाला एवं गौसेवा में निरंतर योगदान।</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18 Gotra Explorer -->
+        <div id="gotra-explorer" class="reveal">
+          <div class="gotra-toolbar">
+            <div class="gotra-heading">
+              <h3 data-i18n="gotraTitle">अग्रवाल समाज के 18 गोत्र</h3>
+              <p data-i18n="gotraSub">किसी भी गोत्र कार्ड पर क्लिक कर संबंधित ऋषि एवं विवरण देखें।</p>
+            </div>
+            <div class="search-box">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="gotra-search" data-i18n-placeholder="gotraSearchPh"
+                placeholder="गोत्र या ऋषि का नाम खोजें..." />
+            </div>
+          </div>
+          <div class="gotra-grid" id="gotra-grid"></div>
+          <div class="gotra-footnote" data-i18n="gotraFootnote">
+            नोट: क्षेत्रीय परंपराओं और उच्चारण के अनुसार कुछ स्थानों पर गोयल/गोएल, ऐरन/एरण, मधुकुल/मन्दल व नांगल/भंदल
+            नामों में हल्का अंतर पाया जाता है।
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-gold-rule"></div>
+
+    <!-- Section 2: Committee / Karyakarini -->
+    <section class="section bg-parchment" id="committee">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="committeeEyebrow">संगठन नेतृत्व</div>
+          <h2 class="section-title" data-i18n="committeeTitle">कार्यकारिणी समिति एवं प्रकोष्ठ</h2>
+          <div class="lotus-divider"><span>✦</span></div>
+          <p class="section-desc" data-i18n="committeeDesc">
+            समाज के संचालन और सेवा प्रकल्पों में समर्पित हमारे सम्मानित पदाधिकारी (उदाहरण सूची)।
+          </p>
+        </div>
+
+        <div class="events-toolbar" style="justify-content:center;">
+          <div class="filter-tabs" id="committee-tabs" style="margin-bottom:0;">
+            <button type="button" class="tab-btn active" data-wing="all" data-i18n="tabAll">सभी सदस्य</button>
+            <button type="button" class="tab-btn" data-wing="core" data-i18n="tabCore">मुख्य कार्यकारिणी</button>
+            <button type="button" class="tab-btn" data-wing="patron" data-i18n="tabPatron">संरक्षक मंडल</button>
+            <button type="button" class="tab-btn" data-wing="mahila" data-i18n="tabMahila">महिला मंडल</button>
+            <button type="button" class="tab-btn" data-wing="youth" data-i18n="tabYouth">युवा संघ</button>
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" id="add-committee-btn" style="display:none;"
+            data-i18n="btnAddCommittee">+ पदाधिकारी जोड़ें</button>
+        </div>
+
+        <div class="committee-grid reveal" id="committee-grid"></div>
+      </div>
+    </section>
+
+    <div class="section-gold-rule"></div>
+
+    <!-- Section 3: Events & Photo Gallery -->
+    <section class="section" id="events">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="eventsEyebrow">उत्सव एवं संस्मरण</div>
+          <h2 class="section-title" data-i18n="eventsTitle">आगामी कार्यक्रम एवं फोटो गैलरी</h2>
+          <div class="lotus-divider"><span>🪔</span></div>
+          <p class="section-desc" data-i18n="eventsDesc">
+            समाज के धार्मिक, सांस्कृतिक और जनसेवा आयोजनों में सपरिवार सहभागी बनें।
+          </p>
+        </div>
+
+        <!-- Operator Notice Bar (visible when logged in) -->
+        <div class="operator-status-bar" id="events-operator-bar" style="display:none;">
+          <span>✅ <span data-i18n="operatorHint">ऑपरेटर मोड चालू है — आप कार्यक्रम एवं सूचनाएँ जोड़, संपादित या हटा सकते
+              हैं।</span></span>
+        </div>
+
+        <!-- Latest News & Announcements Board -->
+        <div class="news-board reveal" id="news">
+          <div class="news-board-header">
+            <div>
+              <h3>📢 <span data-i18n="newsTitle">ताज़ा समाचार एवं सूचना पट्ट</span></h3>
+              <p data-i18n="newsSub">समाज की आवश्यक सूचनाएँ, बैठक विवरण एवं ताज़ा समाचार।</p>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="add-news-btn" data-i18n="btnAddNews">+ नई सूचना /
+              न्यूज़ जोड़ें</button>
+          </div>
+          <div class="news-grid" id="news-grid"></div>
+        </div>
+
+        <div class="events-toolbar">
+          <div class="filter-tabs" id="event-tabs" style="margin-bottom:0;">
+            <button type="button" class="tab-btn active" data-status="all" data-i18n="evTabAll">सभी कार्यक्रम</button>
+            <button type="button" class="tab-btn" data-status="upcoming" data-i18n="evTabUpcoming">आगामी</button>
+            <button type="button" class="tab-btn" data-status="past" data-i18n="evTabPast">सम्पन्न</button>
+          </div>
+          <button type="button" class="btn btn-maroon btn-sm" id="add-event-btn" data-i18n="btnAddEvent">+ नया कार्यक्रम
+            जोड़ें</button>
+        </div>
+
+        <div class="events-grid reveal" id="events-grid"></div>
+
+        <!-- Gallery Block -->
+        <div class="gallery-section-block reveal" id="gallery">
+          <div class="section-header" style="margin-bottom: 30px;">
+            <h3 class="section-title" style="font-size: 1.9rem;" data-i18n="galleryTitle">झलकियाँ — फोटो गैलरी</h3>
+            <p class="section-desc" data-i18n="gallerySub">फोटो पर क्लिक करके बड़े आकार में देखें।</p>
+          </div>
+          <div class="events-toolbar" style="justify-content:center;">
+            <div class="filter-tabs" id="gallery-tabs" style="margin-bottom:0;">
+              <button type="button" class="tab-btn active" data-cat="all" data-i18n="galAll">सभी चित्र</button>
+              <button type="button" class="tab-btn" data-cat="utsav" data-i18n="galUtsav">उत्सव</button>
+              <button type="button" class="tab-btn" data-cat="seva" data-i18n="galSeva">सेवा एवं धर्मशाला</button>
+              <button type="button" class="tab-btn" data-cat="shiksha" data-i18n="galShiksha">शिक्षा व धरोहर</button>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="manage-gallery-btn" style="display:none;"
+              data-i18n="btnManageGallery">🖼️ गैलरी फोटो बदलें</button>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-gold-rule"></div>
+
+    <!-- Section 4: Samaj Janganana (Census) -->
+    <section class="section bg-parchment" id="census">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="censusEyebrow">परिवार सर्वेक्षण एवं आँकड़े</div>
+          <h2 class="section-title" data-i18n="censusTitle">श्री अग्रवाल समाज जनगणना</h2>
+          <div class="lotus-divider"><span>📊</span></div>
+          <p class="section-desc" data-i18n="censusDesc">
+            समाज के प्रत्येक परिवार का विवरण जनगणना कॉलम में दर्ज करें — लाइव संख्या, गोत्र-वार आँकड़े और CSV एक्सपोर्ट
+            सुविधा के साथ।
+          </p>
+        </div>
+
+        <!-- Live Census Summary KPIs -->
+        <div class="census-kpi-grid reveal" id="census-kpis">
+          <div class="census-kpi-card">
+            <div class="census-kpi-icon">🏠</div>
+            <div class="census-kpi-value" id="kpi-families">0</div>
+            <div class="census-kpi-label" data-i18n="kpiFamilies">कुल पंजीकृत परिवार</div>
+          </div>
+          <div class="census-kpi-card">
+            <div class="census-kpi-icon">👥</div>
+            <div class="census-kpi-value" id="kpi-total-pop">0</div>
+            <div class="census-kpi-label" data-i18n="kpiPop">कुल जनसंख्या</div>
+          </div>
+          <div class="census-kpi-card">
+            <div class="census-kpi-icon">⚖️</div>
+            <div class="census-kpi-value" id="kpi-gender">0 / 0</div>
+            <div class="census-kpi-label" data-i18n="kpiGender">पुरुष / महिला</div>
+          </div>
+          <div class="census-kpi-card">
+            <div class="census-kpi-icon">🪷</div>
+            <div class="census-kpi-value" id="kpi-gotras">0</div>
+            <div class="census-kpi-label" data-i18n="kpiGotras">शामिल गोत्र</div>
+          </div>
+        </div>
+
+        <div class="census-layout reveal">
+          <!-- Census Records Column -->
+          <div class="panel-card">
+            <div class="panel-header">
+              <h3 data-i18n="censusTableTitle">जनगणना अभिलेख कॉलम</h3>
+              <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <span class="gotra-pill" id="census-count">6 परिवार</span>
+                <button type="button" class="btn btn-outline btn-sm" id="export-census-csv" data-i18n="btnExportCsv">⬇
+                  CSV डाउनलोड</button>
+              </div>
+            </div>
+
+            <div class="directory-filters">
+              <input type="text" class="input-control" id="census-search" data-i18n-placeholder="censusSearchPh"
+                placeholder="मुखिया, क्षेत्र, पता या व्यवसाय खोजें..." />
+              <select class="select-control" id="census-gotra-filter"></select>
+            </div>
+
+            <div class="census-table-wrap">
+              <table class="census-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="thId">क्र.</th>
+                    <th data-i18n="thHead">परिवार मुखिया / क्षेत्र</th>
+                    <th data-i18n="thGotra">गोत्र</th>
+                    <th data-i18n="thSplit">पु. / म. / ब.</th>
+                    <th data-i18n="thTotal">कुल</th>
+                    <th class="auth-col-only" data-i18n="thAction" style="display:none;">हटाएँ</th>
+                  </tr>
+                </thead>
+                <tbody id="census-tbody"></tbody>
+              </table>
+            </div>
+
+            <!-- Live Gotra-wise Summary Breakdown -->
+            <div class="census-breakdown">
+              <div class="census-breakdown-title" data-i18n="censusBreakdownTitle">गोत्र-वार जनसंख्या विवरण (शीर्ष)
+              </div>
+              <div class="breakdown-bars" id="census-breakdown-bars"></div>
+            </div>
+          </div>
+
+          <!-- Census Entry Form Panel (Login-Protected) -->
+          <div class="panel-card auth-gate-card" id="census-form-card">
+            <div class="auth-lock-overlay" id="census-lock-overlay">
+              <div class="auth-lock-box">
+                <div class="auth-lock-icon">🔒</div>
+                <h4 data-i18n="lockBannerTitle">केवल अधिकृत लॉगिन सदस्य हेतु</h4>
+                <p data-i18n="lockBannerDesc">जनगणना परिवार प्रपत्र में नया रिकॉर्ड जोड़ने के लिए कृपया लॉगिन करें।</p>
+                <button type="button" class="btn btn-primary btn-sm" id="unlock-census-btn"
+                  data-i18n="btnUnlockLogin">लॉगिन करके खोलें</button>
+              </div>
+            </div>
+            <div class="panel-header">
+              <h3 data-i18n="censusFormTitle">जनगणना परिवार प्रपत्र</h3>
+              <span class="gotra-pill" id="census-live-total">कुल: 4</span>
+            </div>
+            <form class="form-grid" id="census-form">
+              <div class="form-field">
+                <label for="cen-head" data-i18n="lblHeadName">परिवार के मुखिया का नाम *</label>
+                <input type="text" id="cen-head" class="input-control" required placeholder="उदा. श्री राकेश बंसल" />
+              </div>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="cen-gotra" data-i18n="lblGotra">गोत्र चुनें *</label>
+                  <select id="cen-gotra" class="select-control" required></select>
+                </div>
+                <div class="form-field">
+                  <label for="cen-phone" data-i18n="lblPhone">मोबाइल नंबर *</label>
+                  <input type="tel" id="cen-phone" class="input-control" required placeholder="98XXXXXXXX" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="cen-area" data-i18n="lblArea">वार्ड / क्षेत्र / नगर *</label>
+                  <input type="text" id="cen-area" class="input-control" required
+                    placeholder="वार्ड 12 / सिविल लाइन्स" />
+                </div>
+                <div class="form-field">
+                  <label for="cen-prof" data-i18n="lblProfession">मुख्य व्यवसाय / पेशा *</label>
+                  <input type="text" id="cen-prof" class="input-control" required placeholder="व्यापार / CA / डॉक्टर" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="cen-address" data-i18n="lblAddress">पूर्ण पता</label>
+                <input type="text" id="cen-address" class="input-control" placeholder="मकान नं., गली, मोहल्ला" />
+              </div>
+
+              <div class="census-counts-box">
+                <div class="census-counts-heading" data-i18n="lblMembersBreakdown">परिवार सदस्य संख्या (जनगणना विवरण)
+                </div>
+                <div class="form-row-4">
+                  <div class="form-field">
+                    <label for="cen-male" data-i18n="lblMale">पुरुष</label>
+                    <input type="number" id="cen-male" class="input-control" min="0" max="30" value="2" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cen-female" data-i18n="lblFemale">महिला</label>
+                    <input type="number" id="cen-female" class="input-control" min="0" max="30" value="2" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cen-children" data-i18n="lblChildren">बच्चे</label>
+                    <input type="number" id="cen-children" class="input-control" min="0" max="20" value="0" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cen-seniors" data-i18n="lblSeniors">वरिष्ठ (60+)</label>
+                    <input type="number" id="cen-seniors" class="input-control" min="0" max="15" value="0" required />
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-maroon" data-i18n="btnSubmitCensus">जनगणना प्रपत्र जमा करें एवं पावती
+                पाएँ</button>
+              <div class="demo-note" data-i18n="demoStorageNote">
+                ℹ️ यह डेमो पोर्टल है — आपके द्वारा दर्ज किए गए जनगणना आँकड़े एवं बायोडाटा सुरक्षित रूप से आपके ब्राउज़र
+                में सहेजे जाते हैं।
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Vivah Parichay (Matrimonial) — Royal Maroon Band -->
+    <section class="section bg-royal-pattern" id="matrimonial">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="matriEyebrow">पारिवारिक परिचय मंच</div>
+          <h2 class="section-title" data-i18n="matriTitle">विवाह परिचय (वर-वधू बायोडाटा)</h2>
+          <div class="lotus-divider"><span>💍</span></div>
+          <p class="section-desc" data-i18n="matriDesc">
+            संस्कारी, सुशिक्षित अग्रवाल परिवारों के लिए गरिमामय एवं पारंपरिक परिचय मंच।
+          </p>
+        </div>
+
+        <div class="matri-toolbar reveal">
+          <div class="filter-tabs" style="margin-bottom:0;" id="matri-tabs">
+            <button type="button" class="tab-btn active" data-gender="all" data-i18n="matriAll">सभी प्रोफाइल</button>
+            <button type="button" class="tab-btn" data-gender="bride" data-i18n="matriBride">वधू (Bride)</button>
+            <button type="button" class="tab-btn" data-gender="groom" data-i18n="matriGroom">वर (Groom)</button>
+          </div>
+          <div class="matri-filters">
+            <select class="select-control" id="matri-gotra-filter"
+              style="min-width:170px; background:rgba(255,252,245,0.95); color:#2b1815;"></select>
+            <button type="button" class="btn btn-gold btn-sm" id="open-biodata-btn" data-i18n="btnAddBiodata">+ बायोडाटा
+              जोड़ें</button>
+          </div>
+        </div>
+
+        <div class="matri-grid reveal" id="matri-grid"></div>
+      </div>
+    </section>
+
+    <div class="section-gold-rule"></div>
+
+    <!-- Section 6: Contact Us -->
+    <section class="section bg-parchment" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow" data-i18n="contactEyebrow">संपर्क सूत्र</div>
+          <h2 class="section-title" data-i18n="contactTitle">हमसे जुड़ें — श्री अग्रसेन भवन</h2>
+          <div class="lotus-divider"><span>📞</span></div>
+          <p class="section-desc" data-i18n="contactDesc">
+            किसी भी कार्यक्रम, सेवा प्रकल्प, सदस्यता या सुझाव के लिए हमारे कार्यालय से संपर्क करें।
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info-list">
+            <div class="contact-item">
+              <div class="contact-icon">🏛️</div>
+              <div>
+                <h4 data-i18n="officeAddrTitle">कार्यालय पता</h4>
+                <p data-i18n="officeAddr">अग्रवाल धर्मशाला, अनाज मंडी, करौली</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4 data-i18n="officePhoneTitle">हेल्पलाइन / दूरभाष</h4>
+                <p data-i18n="officePhoneVal">+91 98XXX XX000 • 011-XXXX-XXXX</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4 data-i18n="officeEmailTitle">ईमेल पता</h4>
+                <p data-i18n="officeEmailVal">info@shriagarwalsamaj.example</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <h4 data-i18n="officeTimeTitle">कार्यालय समय</h4>
+                <p data-i18n="officeTime">सोमवार – शनिवार: प्रातः 10:00 से सायं 6:30 बजे तक</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header">
+              <h3 data-i18n="contactFormTitle">संदेश / सुझाव भेजें</h3>
+            </div>
+            <form class="form-grid" id="contact-form">
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="c-name" data-i18n="lblFullName">पूरा नाम *</label>
+                  <input type="text" id="c-name" class="input-control" required />
+                </div>
+                <div class="form-field">
+                  <label for="c-phone" data-i18n="lblPhone">मोबाइल नंबर *</label>
+                  <input type="tel" id="c-phone" class="input-control" required />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="c-subject" data-i18n="lblSubject">विषय</label>
+                <input type="text" id="c-subject" class="input-control"
+                  placeholder="सदस्यता / धर्मशाला बुकिंग / कार्यक्रम" />
+              </div>
+              <div class="form-field">
+                <label for="c-message" data-i18n="lblMessage">आपका संदेश *</label>
+                <textarea id="c-message" rows="4" class="textarea-control" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-maroon" data-i18n="btnSendMsg">संदेश भेजें</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Royal Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-brand-title font-royal" data-i18n="brandName">श्री अग्रवाल समाज</h3>
+          <p style="font-size:0.9rem; line-height:1.7; max-width:320px;" data-i18n="footerDesc">
+            महाराजा अग्रसेन जी के 'एक ईंट, एक रुपया' सिद्धांत से प्रेरित — शिक्षा, चिकित्सा, संस्कार और सामाजिक एकता
+            हेतु समर्पित।
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerQuick">त्वरित लिंक</h4>
+          <ul class="footer-links">
+            <li><a href="#heritage" data-i18n="navHeritage">परिचय व गोत्र</a></li>
+            <li><a href="#committee" data-i18n="navCommittee">कार्यकारिणी</a></li>
+            <li><a href="#events" data-i18n="navEvents">कार्यक्रम व गैलरी</a></li>
+            <li><a href="#census" data-i18n="navCensus">जनगणना</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerServices">सेवाएँ व प्रकोष्ठ</h4>
+          <ul class="footer-links">
+            <li><a href="#matrimonial" data-i18n="navMatri">विवाह परिचय</a></li>
+            <li><a href="#gotra-explorer" data-i18n="quickGotra">18 गोत्र सूची</a></li>
+            <li><a href="#contact" data-i18n="navContact">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footerConnect">संपर्क एवं समय</h4>
+          <ul class="footer-links">
+            <li>📍 <span data-i18n="officeAddr">अग्रवाल धर्मशाला, अनाज मंडी, करौली</span></li>
+            <li>📞 <span data-i18n="officePhoneShort">+91 98XXX XX000</span></li>
+            <li>✉️ <span data-i18n="officeEmailVal">info@shriagarwalsamaj.example</span></li>
+            <li>🕒 <span data-i18n="officeTime">सोम–शनि: 10:00 – 6:30</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Website Builder / Developer Credit Strip -->
+      <div class="builder-credit-card" id="builder-credit-card">
+        <div class="builder-credit-left">
+          <div class="builder-avatar">
+            <img id="builder-photo-img" src="assets/builder-photo.jpg" alt="Website Builder" />
+          </div>
+          <div class="builder-meta">
+            <span class="builder-eyebrow" data-i18n="builderEyebrow">वेबसाइट निर्माण एवं डिज़ाइन</span>
+            <strong class="builder-name" id="builder-name-text" data-i18n="builderName">आपका नाम (Website Builder)</strong>
+            <span class="builder-role" id="builder-role-text" data-i18n="builderRole">डिजिटल पोर्टल एवं वेब डिज़ाइनर</span>
+          </div>
+        </div>
+        <div class="builder-contact">
+          <span id="builder-phone-text" data-i18n="builderPhone">📞 +91 98XXX XX000</span>
+          <button type="button" class="btn btn-gold btn-sm" id="edit-builder-btn" style="display:none;" data-i18n="btnEditBuilder">✏️ संपादित करें</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 श्री अग्रवाल समाज। सर्वधिकार सुरक्षित।</span>
+        <span style="color:var(--gold-300); font-weight:600;" data-i18n="footerMotto">जय श्री अग्रसेन • जय माँ
+          महालक्ष्मी</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Generic Interactive Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-backdrop" role="dialog" aria-modal="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close" id="lightbox-close" aria-label="Close lightbox">×</button>
+      <img id="lightbox-img" src="" alt="Gallery photograph" />
+      <div class="lightbox-meta">
+        <div>
+          <div id="lightbox-cat" style="font-size:0.78rem; color:var(--gold-300); font-weight:700;"></div>
+          <div id="lightbox-caption" style="font-size:1rem; font-weight:600;"></div>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="btn btn-outline-light btn-sm" id="lb-prev">←</button>
+          <button type="button" class="btn btn-outline-light btn-sm" id="lb-next">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Admin Text Edit Bar (shown only when Inline Text Edit Mode is ON) -->
+  <div class="inline-edit-bar" id="inline-edit-bar" style="display:none;">
+    <span>✍️ <span id="inline-edit-bar-msg">टेक्स्ट एडिट मोड चालू है — किसी भी टेक्स्ट पर क्लिक करके सीधे बदलें</span></span>
+    <button type="button" class="btn btn-gold btn-sm" id="inline-edit-done-btn">✓ हो गया</button>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-top" id="back-top" aria-label="Back to top">↑</button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span>✨</span>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
